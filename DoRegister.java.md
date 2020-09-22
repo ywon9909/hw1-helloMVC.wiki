@@ -1,6 +1,3 @@
-Welcome to the hw1-helloMVC wiki!
-
-# DoRegister.java
 
 package controller;
 
